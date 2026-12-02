@@ -15,7 +15,22 @@ P1_HELMET_CUSTOM(Boon);
 P1_HELMET_VISOR_CUSTOM(Burnt,Bacta);
 P1_HELMET_CUSTOM(Caboose);
 //P1_HELMET_CUSTOM(Calvin);
-P1_HELMET_VISOR_CUSTOM(Catholic,Kyber);
+//P1_HELMET_VISOR_CUSTOM(Catholic,Kyber);
+class CLASS(Helmet_Phase1_Catholic_On): CLASS(Helmet_Phase1_Base) {
+    SCOPE_PUBLIC;
+    displayName = "[KC] INF P1 Helmet ('Catholic') - Perma Kyber";
+    hiddenSelectionsTextures[] = {
+        QPATHTOF(data\helmets\phase1\Catholic_camo1_co.paa),
+        QPATHTOF(data\visors\Kyber_camo2_co.paa)
+   };
+   hiddenSelectionsMaterials[] = {
+        "",
+        "\a3\characters_f_bootcamp\common\data\vrarmoremmisive.rvmat"
+    };
+
+    EGVAR(armor,nvHelmetOff) = QCLASS(Helmet_Phase1_Catholic_On);
+    EGVAR(armor,nvHelmetOn) = QCLASS(Helmet_Phase1_CatholicKyber_On);
+};
 P1_HELMET_CUSTOM(Cherry);
 P1_HELMET_CUSTOM(Church);
 P1_HELMET_CUSTOM(Cinna);
