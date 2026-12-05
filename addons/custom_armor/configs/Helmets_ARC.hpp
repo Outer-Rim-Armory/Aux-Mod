@@ -28,7 +28,7 @@ ARC_HELMET_VISOR_CUSTOM(Drake,Bacta);
 //};
 
 ARC_HELMET_VISOR_CUSTOM(Cough,Crimson);
-class CLASS(Helmet_ARC_Cough_Night): CLASS(Helmet_ARC_Base) {
+class CLASS(Helmet_ARC_Cough_Night): CLASS(Helmet_ARC_Cough) {
     displayName = "[KC] SF ARC P1.5 Helm ('Cough') - Night";
     hiddenSelectionsTextures[] = {
         QPATHTOF(data\helmets\arc\camo\night\Cough_camo1_co.paa),
@@ -55,7 +55,7 @@ ARC_HELMET_CUSTOM(Evo);
 ARC_HELMET_VISOR_CUSTOM(Hagrid,Plasma);
 ARC_HELMET_VISOR_CUSTOM(Harry,Plasma);
 ARC_HELMET_VISOR_CUSTOM(Leon,Bacta);
-class CLASS(Helmet_ARC_Leon_Night): CLASS(Helmet_ARC_Base) {
+class CLASS(Helmet_ARC_Leon_Night): CLASS(Helmet_ARC_Leon) {
     displayName = "[KC] SF ARC P1.5 Helm ('Leon') - Night";
     hiddenSelectionsTextures[] = {
         QPATHTOF(data\helmets\arc\camo\night\Leon_camo1_co.paa),
@@ -81,7 +81,7 @@ class CLASS(Helmet_ARC_LeonBacta_Night): CLASS(Helmet_ARC_Leon_Night) {
 ARC_HELMET_VISOR_CUSTOM(Sin,Crimson);
 ARC_HELMET_VISOR_CUSTOM(Sogi,Plasma);
 ARC_HELMET_VISOR_CUSTOM(Swoop,Bacta);
-class CLASS(Helmet_ARC_Swoop_Night): CLASS(Helmet_ARC_Base) {
+class CLASS(Helmet_ARC_Swoop_Night): CLASS(Helmet_ARC_Swoop) {
     displayName = "[KC] SF ARC P1.5 Helm ('Swoop') - Night";
     hiddenSelectionsTextures[] = {
         QPATHTOF(data\helmets\arc\camo\night\Swoop_camo1_co.paa),
