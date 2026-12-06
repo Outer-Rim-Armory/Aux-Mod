@@ -13,7 +13,7 @@ class CLASS(Helmet_Phase2_ARMR_Catholic_ON): CLASS(Helmet_Phase2_ARMR_Base) {
     };
 
     EGVAR(armor,nvHelmetOff) = QCLASS(Helmet_Phase2_ARMR_Catholic_ON);
-    EGVAR(armor,nvHelmetOn) = QCLASS(Helmet_Phase2_ARMR_CatholicKyber_ON);
+    EGVAR(armor,nvHelmetOn) = QCLASS(Helmet_Phase2_ARMR_Catholic_ON);
 };
 
 //P2_ARMR_HELMET_VISOR_CUSTOM(Grey,Bacta);

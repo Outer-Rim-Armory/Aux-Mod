@@ -73,12 +73,6 @@ class CfgVehicles {
         };
     };
 
-    class CLASS(Joe_Gonk): CLASS(Gonk_Base) {
-        SCOPE_PUBLIC;
-        displayName = "Joe Gonk";
-        hiddenSelectionsTextures[] = {QPATHTOF(data\gonk\Joe_Gonk_co.paa)};
-    };
-
     class CLASS(Gonk_Permissions): CLASS(Gonk_Base) {
         SCOPE_PUBLIC;
         displayName = "Permissions Gonk";
