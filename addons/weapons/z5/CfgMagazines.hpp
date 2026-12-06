@@ -1,7 +1,7 @@
 class CfgMagazines {
     class CLASS(Mag_Base);
     class CLASS(Mag_400Rnd_Z5): CLASS(Mag_Base) {
-        SCOPE_PUBLIC;
+        SCOPE_PRIVATE;
         displayName = "[KC] Z-5 GMG Case";
         displayNameShort = "HE Grenade Belt";
         descriptionShort = "Grenade Belt Pack<br/>Rounds: 400<br/>Used In: Z-5";

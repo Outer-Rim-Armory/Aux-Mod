@@ -29,7 +29,7 @@ class CLASS(Helmet_Phase1_Catholic_On): CLASS(Helmet_Phase1_Base) {
     };
 
     EGVAR(armor,nvHelmetOff) = QCLASS(Helmet_Phase1_Catholic_On);
-    EGVAR(armor,nvHelmetOn) = QCLASS(Helmet_Phase1_CatholicKyber_On);
+    EGVAR(armor,nvHelmetOn) = QCLASS(Helmet_Phase1_Catholic_On);
 };
 P1_HELMET_CUSTOM(Cherry);
 P1_HELMET_CUSTOM(Church);
