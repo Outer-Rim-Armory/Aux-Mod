@@ -165,37 +165,37 @@ class CfgVehicles {
                 hideOnUse = TRUE;
                 priority = 5;
                 condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'Carnage' and {ace_player == currentPilot this});
-                statement = QUOTE(this say3D 'CLASS(Sound_Horn_Carnage)');
+                statement = QUOTE([ARR_2(this,[ARR_2('CLASS(Sound_Horn_Carnage)',150)])] remoteExec [ARR_2('say3D',0)]);
             };
             class HornHarry: HornCarnage {
                 displayName = "<t color='#c22d2d'> Play Horn [Harry] </t>";
                 condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'Harry' and {ace_player == currentPilot this});
-                statement = QUOTE(this say3D 'CLASS(Sound_Horn_Harry)');
+                statement = QUOTE([ARR_2(this,[ARR_2('CLASS(Sound_Horn_Harry)',150)])] remoteExec [ARR_2('say3D',0)]);
             };
             class HornGoldie: HornCarnage {
                 displayName = "<t color='#c22d2d'> Play Horn [Goldie] </t>";
                 condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'Goldie' and {ace_player == currentPilot this});
-                statement = QUOTE(this say3D 'CLASS(Sound_Horn_Goldie)');
+                statement = QUOTE([ARR_2(this,[ARR_2('CLASS(Sound_Horn_Goldie)',150)])] remoteExec [ARR_2('say3D',0)]);
             };
             class HornCough: HornCarnage {
                 displayName = "<t color='#c22d2d'> Play Horn [Cough] </t>";
                 condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'Cough' and {ace_player == currentPilot this});
-                statement = QUOTE(this say3D 'CLASS(Sound_Horn_Cough)');
+                statement = QUOTE([ARR_2(this,[ARR_2('CLASS(Sound_Horn_Cough)',150)])] remoteExec [ARR_2('say3D',0)]);
             };
             class HornJester: HornCarnage {
                 displayName = "<t color='#c22d2d'> Play Horn [Jester] </t>";
                 condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'Jester' and {ace_player == currentPilot this});
-                statement = QUOTE(this say3D 'CLASS(Sound_Horn_Jester)');
+                statement = QUOTE([ARR_2(this,[ARR_2('CLASS(Sound_Horn_Jester)',150)])] remoteExec [ARR_2('say3D',0)]);
             };
             class HornRDF: HornCarnage {
                 displayName = "<t color='#c22d2d'> Play Horn [RDF] </t>";
                 condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'RDF' and {ace_player == currentPilot this});
-                statement = QUOTE(this say3D 'CLASS(Sound_Horn_RDF)');
+                statement = QUOTE([ARR_2(this,[ARR_2('CLASS(Sound_Horn_RDF)',150)])] remoteExec [ARR_2('say3D',0)]);
             };
             class HornArza: HornCarnage {
                 displayName = "<t color='#c22d2d'> Play Horn [Arza] </t>";
                 condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'Arza' and {ace_player == currentPilot this});
-                statement = QUOTE(this say3D 'CLASS(Sound_Horn_Arza)');
+                statement = QUOTE([ARR_2(this,[ARR_2('CLASS(Sound_Horn_Arza)',150)])] remoteExec [ARR_2('say3D',0)]);
             };
         };
 
