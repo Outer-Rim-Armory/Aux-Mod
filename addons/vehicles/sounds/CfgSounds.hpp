@@ -60,6 +60,10 @@ class CfgSounds {
         name = "RDF Horn";
         sound[] = {QPATHTOF(sounds\data\audio\hornet\RDF_Horn.ogg), 30, 1, 100};
     };
+    class CLASS(Sound_Horn_Arza): CLASS(Sound_Base) {
+        name = "RDF Horn";
+        sound[] = {QPATHTOF(sounds\data\audio\hornet\Arza_Horn.ogg), 30, 1, 100};
+    };
     class CLASS(Sound_Horn_Dexus): CLASS(Sound_Base) {
         name = "Dexus Howl";
         sound[] = {QPATHTOF(sounds\data\audio\atte\Dexus_Howl.ogg), 50, 1, 4800};

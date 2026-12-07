@@ -32,7 +32,8 @@ class CfgVehicles {
             "Cough", 0,
             "Goldie", 0,
             "Jester", 0,
-            "RDF", 0
+            "RDF", 0,
+            "Arza", 0
         };
         class TextureSources {
             class KeeliCompany {
@@ -144,6 +145,14 @@ class CfgVehicles {
                     QPATHTOF(land\hornet\data\textures\rdf\RDF_Interior_co.paa)
                 };
             };
+            class Arza: KeeliCompany {
+                displayName = "Arza";
+                textures[] = {
+                    QPATHTOF(land\hornet\data\textures\arza\Body_co.paa),
+                    QPATHTOF(land\hornet\data\textures\kc\KC_Wheels_co.paa),
+                    QPATHTOF(land\hornet\data\textures\kc\KC_Interior_co.paa)
+                };
+            };
         };
 
         class UserActions: UserActions {
@@ -182,6 +191,11 @@ class CfgVehicles {
                 displayName = "<t color='#c22d2d'> Play Horn [RDF] </t>";
                 condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'RDF' and {ace_player == currentPilot this});
                 statement = QUOTE(this say3D 'CLASS(Sound_Horn_RDF)');
+            };
+            class HornArza: HornCarnage {
+                displayName = "<t color='#c22d2d'> Play Horn [Arza] </t>";
+                condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'Arza' and {ace_player == currentPilot this});
+                statement = QUOTE(this say3D 'CLASS(Sound_Horn_Arza)');
             };
         };
 
@@ -235,7 +249,8 @@ class CfgVehicles {
             "Cough", 0,
             "Goldie", 0,
             "Jester", 0,
-            "RDF", 0
+            "RDF", 0,
+            "Arza", 0
         };
         class TextureSources {
             class KeeliCompany {
@@ -347,6 +362,14 @@ class CfgVehicles {
                     QPATHTOF(land\hornet\data\textures\rdf\RDF_Interior_co.paa)
                 };
             };
+            class Arza: KeeliCompany {
+                displayName = "Arza";
+                textures[] = {
+                    QPATHTOF(land\hornet\data\textures\arza\Body_co.paa),
+                    QPATHTOF(land\hornet\data\textures\kc\KC_Wheels_co.paa),
+                    QPATHTOF(land\hornet\data\textures\kc\KC_Interior_co.paa)
+                };
+            };
         };
 
         class UserActions {
@@ -385,6 +408,11 @@ class CfgVehicles {
                 displayName = "<t color='#c22d2d'> Play Horn [RDF] </t>";
                 condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'RDF' and {ace_player == currentPilot this});
                 statement = QUOTE([ARR_2(this,[ARR_2('CLASS(Sound_Horn_RDF)',150)])] remoteExec [ARR_2('say3D',0)]);
+            };
+            class HornArza: HornCarnage {
+                displayName = "<t color='#c22d2d'> Play Horn [Arza] </t>";
+                condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'Arza' and {ace_player == currentPilot this});
+                statement = QUOTE(this say3D 'CLASS(Sound_Horn_Arza)');
             };
         };
 
@@ -470,7 +498,8 @@ class CfgVehicles {
             "Cough", 0,
             "Goldie", 0,
             "Jester", 0,
-            "RDF", 0
+            "RDF", 0,
+            "Arza", 0
         };
         class TextureSources {
             class KeeliCompany {
@@ -582,6 +611,14 @@ class CfgVehicles {
                     QPATHTOF(land\hornet\data\textures\rdf\RDF_Interior_co.paa)
                 };
             };
+            class Arza: KeeliCompany {
+                displayName = "Arza";
+                textures[] = {
+                    QPATHTOF(land\hornet\data\textures\arza\Body_co.paa),
+                    QPATHTOF(land\hornet\data\textures\kc\KC_Wheels_co.paa),
+                    QPATHTOF(land\hornet\data\textures\kc\KC_Interior_co.paa)
+                };
+            };
         };
 
         class UserActions {
@@ -620,6 +657,11 @@ class CfgVehicles {
                 displayName = "<t color='#c22d2d'> Play Horn [RDF] </t>";
                 condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'RDF' and {ace_player == currentPilot this});
                 statement = QUOTE(this say3D 'CLASS(Sound_Horn_RDF)');
+            };
+            class HornArza: HornCarnage {
+                displayName = "<t color='#c22d2d'> Play Horn [Arza] </t>";
+                condition = QUOTE(this getVariable [ARR_2(QQGVAR(currentSkin),'')] == 'Arza' and {ace_player == currentPilot this});
+                statement = QUOTE(this say3D 'CLASS(Sound_Horn_Arza)');
             };
         };
 
