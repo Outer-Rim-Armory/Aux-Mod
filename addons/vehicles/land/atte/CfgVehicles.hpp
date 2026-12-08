@@ -35,8 +35,7 @@ class CfgVehicles {
             "ShowATTERebelMod", TRUE
         };
         waterDamageEngine = 0;
-        maxSpeed = 100;
-        ace_cargo_space = 20;
+        ace_cargo_space = 10;
 
         weapons[] = {QCLASS(Alarm_Juggernaut),"SmokeLauncher"};
                 magazines[] = {

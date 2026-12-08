@@ -30,9 +30,7 @@ class CfgVehicles {
         crew = QCLASS(Unit_Phase2_ARMR_CT);
         typicalCargo[] = {QCLASS(Unit_Phase2_ARMR_CT)};
         waterDamageEngine = 0;
-        armor = 1200;
         ace_cargo_space = 50;
-        fuelCapacity = 12000;
         maxSpeed = 100;
         enginePower = 9000;
 
