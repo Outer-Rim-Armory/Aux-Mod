@@ -26,4 +26,7 @@ class CfgEditorSubcategories {
     class EDSUBCAT(CIS_BXs_WBK) {
         displayName = "09:BX Commando Droids (WBK)";
     };
+    class EDSUBCAT(CIS_Droidekas) {
+        displayName = "06:Droidekas (LS)";
+    };
 };

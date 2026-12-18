@@ -1632,3 +1632,21 @@ class CLASS(Unit_Droid_BX_Captain): CLASS(CIS_Unit_Droid_BX) {
     uniformClass = QCLASS(KC_Uniform_Droid_BX_Captain);
     hiddenSelectionsTextures[] = {QPATHTOF(cis\data\textures\uniforms\KC_bx_captain_co.paa)};
 };
+
+class EventHandlers;
+class ls_droid_droideka;
+
+class CLASS(CIS_Unit_Droid_Droideka): ls_droid_droideka {
+    SCOPE_PUBLIC;
+    displayName = "Droideka";
+    faction = QFACTION(CIS);
+    editorSubcategory = QEDSUBCAT(CIS_Droidekas);
+    editorPreview = EDITOR_PREVIEW(CIS_Unit_Droid_Droidekas);
+
+    class EventHandlers: EventHandlers {
+    class BNA_KC_DroidekaShieldHealth {
+    init = "params ['_unit']; if (!local _unit) exitWith {}; _unit spawn { params ['_unit']; while {alive _unit} do { private _health = _unit getVariable ['ls_droids_shieldHealth', 0]; if (_health > 0 && {_health < 400}) then { _unit setVariable ['ls_droids_shieldHealth', 400, true]; }; sleep 0.5; }; };";
+
+        };
+    };
+};

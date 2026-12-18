@@ -114,6 +114,7 @@ class CfgPatches {
             QCLASS(CIS_Octuptarra_Static_Magna),
             QCLASS(CIS_Octuptarra_Torpedo),
             QCLASS(CIS_Octuptarra_Static_Torpedo),
+            QCLASS(CIS_Unit_Droid_Droideka),
             QCLASS(Droideka),
             QCLASS(Droideka_Sniper),
             QCLASS(CIS_Naval_Gun),

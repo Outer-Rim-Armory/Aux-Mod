@@ -31,7 +31,7 @@ TRACE_2("fnc_droidDeathEffect",_units,_killer);
 if (count _units isEqualTo 0) exitWith {};
 
 {
-    if !(_x isKindOf "LS_droid_Droideka") then {
+    if !(_x isKindOf "ls_droid_droideka") then {
         _x setDamage [1, true, _killer];
     playSound3D [
         selectRandom getArray (configFile >> "CfgJLTSDeathSounds" >> "DeathDroid" >> "emp"),
@@ -42,6 +42,11 @@ if (count _units isEqualTo 0) exitWith {};
         1,
         75
     ];
+    }
+      else {
+        _x setVariable ["ls_droids_shieldHealth", 0, true];
+        _x setVariable ["ls_droids_shieldDisabledUntil", 1e10, true];
+        _x remoteExec ["ls_droids_fnc_deactivateShield", _x];
     };
 } forEach _units;
 nil;
