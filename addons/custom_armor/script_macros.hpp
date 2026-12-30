@@ -658,7 +658,7 @@ class CLASS(DOUBLES(Helmet_Crosshair,var1)##var2): CLASS(DOUBLES(Helmet_Crosshai
         model = QCLASS(Helmets_Scout_Custom); \
         custom = QUOTE(var1); \
     }; \
-} \
+}
 #define SCOUT_HELMET_VISOR_CUSTOM(var1,var2) class CLASS(DOUBLES(Helmet_Scout,var1)): CLASS(Helmet_Scout_Base) { \
     displayName = QUOTE([KC] SF Scout Helm ('##var1##')); \
     hiddenSelectionsTextures[] = { \
