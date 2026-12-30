@@ -658,6 +658,32 @@ class CLASS(DOUBLES(Helmet_Crosshair,var1)##var2): CLASS(DOUBLES(Helmet_Crosshai
         model = QCLASS(Helmets_Scout_Custom); \
         custom = QUOTE(var1); \
     }; \
+} \
+#define SCOUT_HELMET_VISOR_CUSTOM(var1,var2) class CLASS(DOUBLES(Helmet_Scout,var1)): CLASS(Helmet_Scout_Base) { \
+    displayName = QUOTE([KC] SF Scout Helm ('##var1##')); \
+    hiddenSelectionsTextures[] = { \
+        QPATHTOF(data\helmets\scout\DOUBLES(var1,camo1_co.paa)), \
+        QPATHTOF(data\helmets\scout\DOUBLES(var1,camo1_co.paa)) \
+    }; \
+    GVAR(isCustom) = TRUE; \
+    EGVAR(armor,nvCanToggle) = TRUE; \
+    EGVAR(armor,nvHelmetOff) = QCLASS(DOUBLES(Helmet_Scout,var1)); \
+    EGVAR(armor,nvHelmetOn) = QCLASS(DOUBLES(Helmet_Scout,var1)##var2##); \
+    class XtdGearInfo { \
+        model = QCLASS(Helmets_Scout_Custom); \
+        custom = QUOTE(var1); \
+    }; \
+}; \
+class CLASS(DOUBLES(Helmet_Scout,var1)##var2): CLASS(DOUBLES(Helmet_Scout,var1)) { \
+    SCOPE_HIDDEN; \
+    hiddenSelectionsTextures[] = { \
+        QPATHTOF(data\helmets\scout\DOUBLES(var1,camo1_co.paa)), \
+        QPATHTOF(data\visors\DOUBLES(var2,scout_visor_co.paa)) \
+    }; \
+    hiddenSelectionsMaterials[] = { \
+        "", \
+        "\a3\characters_f_bootcamp\common\data\vrarmoremmisive.rvmat" \
+    }; \
 }
 
 #define UNIFORM_CUSTOM(var1) class CLASS(DOUBLES(Uniform,var1)): CLASS(Uniform_Base) { \
