@@ -181,7 +181,7 @@ class CfgVehicles {
             MAG_XX(CLASS(Mag_3Rnd_PLX1_HE),1);
             MAG_XX(ls_mag_classC_thermalDet,5);
             MAG_XX(CLASS(Mag_UGL_10Rnd_HE),5);
-            MAG_XX(CLASS(MAG_15Rnd_DX50C),20);
+            MAG_XX(CLASS(MAG_20Rnd_DX50C),20);
             MAG_XX(CLASS(Mag_150Rnd_X42),20);
         };
     };
@@ -201,7 +201,7 @@ class CfgVehicles {
             MAG_XX(CLASS(Mag_3Rnd_PLX1_HE),3);
             MAG_XX(ls_mag_classC_thermalDet,5);
             MAG_XX(CLASS(Mag_UGL_10Rnd_HE),50);
-            MAG_XX(CLASS(MAG_15Rnd_DX50C),100);
+            MAG_XX(CLASS(Mag_20Rnd_DX50C),100);
             MAG_XX(CLASS(Mag_150Rnd_X42),100);
         };
     };
